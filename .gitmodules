@@ -1,0 +1,9 @@
+[submodule "modules/etna"]
+	path = modules/etna
+	url = https://github.com/complex256/etna.git
+[submodule "modules/ark-core"]
+	path = modules/ark-core
+	url = https://github.com/EdwardSoaresJr/ark-core.git
+[submodule "modules/parts-diagram-ocr"]
+	path = modules/parts-diagram-ocr
+	url = https://github.com/tegos/parts-diagram-ocr.git
