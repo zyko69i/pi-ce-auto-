@@ -26,11 +26,16 @@ Si le dépôt est déjà cloné :
 git submodule update --init --recursive
 ```
 
+## Audit technique
+
+Le premier audit des composants et des pistes spécialisées est disponible dans [docs/AUDIT_INITIAL.md](docs/AUDIT_INITIAL.md). Il distingue les composants réutilisables, les projets sans licence explicite et les prototypes dont le code ne peut pas être repris.
+
 ## État réel de l'assemblage
 
 - [x] Dépôts sources identifiés et licences vérifiées pour les composants listés.
 - [x] Composants amont épinglés sur des commits précis.
-- [ ] Vérifier les installations et tests de chaque composant.
+- [x] Réaliser un premier audit documentaire des architectures, licences et limites.
+- [ ] Vérifier les installations et tests de chaque composant en environnement local.
 - [ ] Définir les échanges de données entre les composants.
 - [ ] Ajouter le flux métier spécifique à la casse : achat du véhicule, démontage, étiquetage, emplacement, stock et vente des pièces.
 
